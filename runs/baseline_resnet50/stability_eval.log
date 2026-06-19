@@ -1,0 +1,10 @@
+subset: 80 (Fight=40 NonFight=40)
+  10/80 t=11s
+  20/80 t=21s
+  30/80 t=27s
+  40/80 t=34s
+  50/80 t=40s
+  60/80 t=46s
+  70/80 t=53s
+  80/80 t=60s
+wrote: /Users/cvidgi/Downloads/cv_project/runs/baseline_resnet50/stability.csv  (60s)

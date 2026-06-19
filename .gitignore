@@ -1,0 +1,36 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Данные и веса (не версионируются, восстанавливаются по инструкции)
+data/RWF-2000/
+data/**/*.avi
+data/**/*.mp4
+data/**/*.npy
+data/**/*.tar
+data/**/*.tar.gz
+data/**/*.zip
+runs/**/*.pt
+runs/**/*.pth
+runs/**/*.ckpt
+
+# Сторонний референсный репозиторий (клонируется отдельно по ссылке в README)
+RWF2000-Video-Database-for-Violence-Detection-master/
+
+# Материалы семинаров (черновики, пока не пушим)
+Seminar.md
+Seminar_*.md
+
+# Видео-кейсы из анализа ошибок (тяжёлые, восстанавливаются скриптом)
+reports/error_cases/**/*.avi
+reports/error_cases/**/*.mp4
+
+# Сохраняем структуру пустых директорий
+!**/.gitkeep

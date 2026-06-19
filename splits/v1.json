@@ -1,0 +1,7989 @@
+{
+  "classes": {
+    "NonFight": 0,
+    "Fight": 1
+  },
+  "root": "./data/RWF-2000",
+  "train": [
+    {
+      "path": "train/Fight/vBwKQfJYG1Q_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Mi4nMB8AHxI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/gNIohJfdvEc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/fBwfFDcgJlk_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/9F6pZn73_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/cHsy9xWM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Jq8neqBlL2Y_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/R1A_AxUKosk_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/I-x0G5pAan0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/SCnBiAteLVI_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/CBfRtxkO1bE_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/7Xe6eysGKeU_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/LbYQs9oA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/cwLtq5Y3_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/tIvvuvuJFYc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/kLHNW0uRutY_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/_6-B11R9FJM_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/OAfV0xPIhZw_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/FZDDNtcaBcw_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/gNUhUpxZ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/FKl98mfo_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/wetyh_1224.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/vBwKQfJYG1Q_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/F7W6PQ3V3y8_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/0_DzLlklZa0_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/bqZo64e6_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/EUgjFWbm_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/QaIY5Au8yOc_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/24E0xYYUz44_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/PlHzsigAFas_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/OTVE3eLAuUM_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/F7W6PQ3V3y8_8.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/oowA6LToeTE_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/oDGm-DOOyI4_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/2KvkZ4yo_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/1O4KGHbRt3M_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/bzw-HKuuQbg_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/l4gqDHx9_dI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/KQTiHlA11fM_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/kLHNW0uRutY_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/PFw7SeFOD04_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/tILABXoHE7s_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PTy2vx8Ejas_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/ev8va5uR_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/I-x0G5pAan0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/LiCakkNH_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/X6V5o-uCYF4_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/cJvLTWGs-SE_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/kLHNW0uRutY_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/OAfV0xPIhZw_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/HVSv9sgz2ZI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/TJfoIe801t8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/vQKHxtrdEHM_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/HVSv9sgz2ZI_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/AG0ofjSP_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/dt8YUGoOSgQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/1dsLuL5Lvbc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/3ZY4hpms_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_6-B11R9FJM_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/erwyrhd_339.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Fc45rUKM_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/0H2s9UJcNJ0_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/kBSHDWaGFyc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/ug2tQMG8DC0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/DTq6Gu30-uA_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/bzw-HKuuQbg_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/gSmdNZya_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/OAfV0xPIhZw_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/VbwTMJroTbI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/DTq6Gu30-uA_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/R2x2rOWh_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/7R1m3V8C30g_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/bzw-HKuuQbg_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/i5xJxtv4gXs_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/QUGT4a6qcJs_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/0_DzLlklZa0_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/5RayT2Vy0EA_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/BOLcNZ5O_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/rfthfd_538.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/NxtwlqSnLbY_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/JJG0bHPur50_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/oIEZ45OCmAw_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/OdxnpEnn_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/RTDSFDSA_677.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/QUGT4a6qcJs_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/3Vw7MoNBgx4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/X6V5o-uCYF4_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/d1b2n9qX_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/ar5ns2zW4lY_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/u2Lkzfb0_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/NPeKBgURcxI_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/RGIpCpdlzI8_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/0QSeuqzpcOQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/kB9NYpu1_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/HG8xQFSd_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/sadsa_957.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/oUqxGhTe_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/HW48LUZKOL4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/zWrAqXFn_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/WCHYnPMG_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ep1_I0f-u7g_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/FB3eqRE8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/tPpXT9VI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/KDOVTf7T_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/sYGIUeBX_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/40l8LuP4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_7.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/aIg9Yb0O7Hg_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/OAfV0xPIhZw_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/HW48LUZKOL4_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/yvNawsRf_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/8bEO4LGr_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/RYFG_781.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/cLsPLNQn_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/3TQqO4N8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Ri_poPbOu-k_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/3CQi0ZCCHvc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/muJDFQqbbmA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/1Ytq2moWGdw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/7qtRgyFsk3s_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/dOM7frJMFbc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/qrWTk-2a13o_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/HAh9eqtO_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/qmvilMkD57M_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/EtRfZ2KP_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/DTq6Gu30-uA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Y1y9Gxs6_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/eF5S8iGLAm4_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/wetyh_1207.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/lmfaDmCCRoY_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/p4DwXTNr-xc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/0H2s9UJcNJ0_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/tgkbh2d9_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/vXvv1gqd_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/RUwo8c4s_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/golJWJCak1k_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/3CQi0ZCCHvc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/-1l5631l3fg_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/XQR0CvyY_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/85dkGMed_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/6TDF_27.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/qmvilMkD57M_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/nj9Rc3lY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/3SS0E4SmTk8_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/DC10fyQgNqo_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/kMI2JME3Aag_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/wNTaSOXj_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/jILBnY3lB2Q_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/4yTlGiDoxBo_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/vBwKQfJYG1Q_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/oMZpqizQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/F7W6PQ3V3y8_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/DL2gWMZA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/a2qLzOu_n0s_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/WXwfibYX_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/skycjZcE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/vBwKQfJYG1Q_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/C8wt47cphU8_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/4RqDG4I4iAk_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Zy04T0RF_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/zZHTBiER_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/3qsou7p57Nk_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/yWnLtCrM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/KklEipxk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/vQKHxtrdEHM_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ZPhVyVZt_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Assault011_x264_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/6mrIIcAQ2fI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/NvYo6CS_i_A_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/3CQi0ZCCHvc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/N1Q9v-saJ_g_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/1tU4kxa51vw_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/SmBrtaGJ_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YaWxiAtCwxE_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/6Dej3-k3MRE_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/JJG0bHPur50_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/7qtRgyFsk3s_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/F7W6PQ3V3y8_7.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/EtRfZ2KP_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/0_DzLlklZa0_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/u-29uYuR2cg_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/SCnBiAteLVI_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/M4syignQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/1A3zEkCHBl8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/F7W6PQ3V3y8_9.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/RbpXgk5M1S0_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_14.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/kLHNW0uRutY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/gI4u3PwG_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/K_7hT4N2QCE_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/cJvLTWGs-SE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/AsGAgf8U2rk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/eF5S8iGLAm4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/U1Z1bVRt_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ajJRyYZUEtA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/r8PX3ZJ1_II_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/a7D2i0HTXGM_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/6Dej3-k3MRE_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/3OKArbzg1uc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/aRvWjteA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/OTVE3eLAuUM_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/qrWTk-2a13o_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Yw7Ip3VS_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/8pKKdS7rhXo_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/PqB7UvdW_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/yKxTC4lT_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/HVSv9sgz2ZI_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/gDeDWPVe_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/LLo_TXIz5-g_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/oVMhWJIpHnc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/vJDAaUzYOi8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/gAFkygeJ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/4grE6XdY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/u1r8f71c_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/PFw7SeFOD04_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/fBwfFDcgJlk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/H1AzC-GyKto_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/i5xJxtv4gXs_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/asdasda_108.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/asdasda_110.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/GzPhV725_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/DC10fyQgNqo_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/SGntTioECg4_997.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/uEzFjs3X_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/rYE6iUUF_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/RYFG_775.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/dNDOYLTf_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/v8cACThQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/wk5WCCti_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/TX2ePcRo_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/bzw-HKuuQbg_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/R1A_AxUKosk_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/tIvvuvuJFYc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/0H2s9UJcNJ0_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/5RayT2Vy0EA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/SXd2yu2LHv0_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/5ieZt2nc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PFw7SeFOD04_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/cAp5A44HRS8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/\u2568\u0192\u2568i\u0301\u2564a\u0300\u0393o\u0300\u00e6\u2568\u00ba\u2564a\u0300\u2568\u0192\u2568i\u0301\u2564c\u0327\u2568n\u0303\u2568\u00bb\u2564c\u0327\u2568\u2591\u2568\u00a5\u2564a\u0308\u0393o\u0300\u00e6\u0393o\u0300\u00e6\u2564a\u0308\u0393o\u0300\u00e6\u2568\u00a2\u2564a\u0308\u0393o\u0300u\u0300\u0393o\u0300o\u0301\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u030a\u2568O\u0308\u2568\u00a2\u2564c\u0327\u2568\u00bc\u2568\u00bb\u2564c\u0327\u2568\u00a2\u2568\u2591\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00e6_urlgot_127.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/8VqTmuq4HcI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/4HH7yMU8y9A_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Fighting014_x264_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/NvYo6CS_i_A_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/sHa6YZW9_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/zuCTuKvj_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/1O4KGHbRt3M_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/BOt8ZMpM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/z19nkHMw_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/_2RYnSFPD_U_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Assault005_x264_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/24E0xYYUz44_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/mbW7VkAf6Yk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/GL9jSSxg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/lS7tAuv0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/uXf4C-YwbtM_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/NPeKBgURcxI_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/oG3Qxvq0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/NPeKBgURcxI_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/QkqaGJ9x_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/rjHXmq47_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Ri_poPbOu-k_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/fK7CSrQ6OpM_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/ATDMY6PzK9U_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/truutrdf_1086.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/N1Q9v-saJ_g_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/oIEZ45OCmAw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/1oEbrZhr_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/lUjx4FXvv34_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/iP6yS_OroMk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/DHhyNrXr_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/fJkWWpNB_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ytjGIK9m_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/SXd2yu2LHv0_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/MwZvUQRO_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/aKK0B4kpKZA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/DX5wwFlF_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/cErr6pCN_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/AkTZX27QhjE_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/XJfaYlr0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/BpargJW29Wo_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/v0wUQPs4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ycOdxOJt_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/aKgSasWRJ2s_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/PxhG17WC_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/dfsafsghg_325.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/NxtwlqSnLbY_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/tILABXoHE7s_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/TfDHgxDm_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/HW48LUZKOL4_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/1tU4kxa51vw_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/H_VQJU0Bqpc_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/jmZqmYnH_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/trhfd_1015.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/videoplayback_94.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/ndNHBJbS_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/vBwKQfJYG1Q_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/XRC_6WgxusI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Fc45rUKM_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/IynvwHe9W3U_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PTy2vx8Ejas_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Ek0jcAoCRw8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/t2z75yT2S_M_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/zuCTuKvj_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/BpargJW29Wo_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/e6iHy7V5_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/aKgSasWRJ2s_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/K_7hT4N2QCE_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/uLGOlxvv_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/hEjHnhy2_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/0vasozvJYvk_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/7LnoFKSl2rs_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/3kpviz7lAMY_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/u2Lkzfb0_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/VXLdrn0b_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/UArjSm2Y_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/OTVE3eLAuUM_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/tzdvtHL7Akk_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/cVYo5yT2_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/UvLAudRA91Y_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/cfks5NXs_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/QzNWGaQi_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/HAoCHqFV_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Ri_poPbOu-k_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/umOs1WLBkuo_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/14YZVngQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/TKBcD3J9Cc8_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/TYX5vuHO_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/24E0xYYUz44_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/mxlWEjopk_c_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/H_VQJU0Bqpc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/HW48LUZKOL4_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/tmm7AxKl_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Q876qiBJYfA_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/qmvilMkD57M_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/1DwRGRND_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/24E0xYYUz44_7.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/GafFu4IZtIA_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/GqDA8E4j_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/fsVC-FnnklU_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/j83up7ni_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Suv_mMs8J9g_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/fwEk96k8g_I_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/C3cT1JGv_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/C7sNO3e2_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ww9L6ULb_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/hrBh5x_3hW0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/o9sRXy5r_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/as4zD6d86q0_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/1XFiS6Lt_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/b6XfVAZC9Zs_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/kExp3yhspR0_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/a2qLzOu_n0s_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/0_DzLlklZa0_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/qIRZ4SMf_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/GafFu4IZtIA_7.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/xW8Esfp9_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/4HH7yMU8y9A_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/asdasda_107.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/cPeNUm31_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/POGFN_429.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/GuLMP_IOrR0_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/a2qLzOu_n0s_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/_q5Nwh4Z6ao_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/V726w0IKCp4_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/a7gBQaAFEtw_5.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ajJRyYZUEtA_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/GafFu4IZtIA_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/E0Huf4Qi0JE_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/PlHzsigAFas_9.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/3OKArbzg1uc_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/HtbVjsRA_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Assault010_x264_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/cBNVcBk3rjg_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/nNUeqFgG_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/jCD7lUJQ7Xc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/kExp3yhspR0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/vQKHxtrdEHM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/GafFu4IZtIA_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/s2S2nIWk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/4RqDG4I4iAk_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/B6DO4tXb_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/mE9Cp4na_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/yldWawWf_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/b6XfVAZC9Zs_7.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/arXD3QM2_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/NxtwlqSnLbY_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/KQTiHlA11fM_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/9GFNxpur_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Pe1uIhp4dAQ_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/EckGCByW_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/OTVE3eLAuUM_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/gzozjcrr_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/JwTPruSFTjk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/1O4KGHbRt3M_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Ile3EVQA_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/DTq6Gu30-uA_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/GuLMP_IOrR0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/VbwTMJroTbI_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/_q5Nwh4Z6ao_7.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/GafFu4IZtIA_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/mRqg-WXiR7Q_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/cqP8OyUh_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/UuMYxOYm_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/lmfaDmCCRoY_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/NxtwlqSnLbY_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/u1r8f71c_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/a\u0300\u0393u\u0302\u00e6\u2568\u0192\u2564a\u030a\u0393o\u0300u\u0302\u0393o\u0300u\u0302\u2564a\u030a\u0393o\u0300u\u0302\u0393o\u0300u\u0302\u2564a\u030a\u2568O\u0308\u2568u\u0301\u2564a\u030a\u2568\u00ab\u0393o\u0300o\u0301\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564c\u0327\u2568\u00bd\u2568i\u0301\u2564a\u030a\u2568\u20a7\u2568\u2556\u2564a\u0300\u2568o\u0300\u2568\u2555\u2564c\u0327\u2568\u2555\u2568\u00a2\u2564a\u030a\u2568\u00a2\u2568\u00a5\u2564a\u030a\u2568i\u0301\u2568o\u0308_urlgot_317.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/bd48s5BpoGY_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Am9mUxPTvK4_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/1tU4kxa51vw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/TuWan04E3gQ_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/pU9BTy7h_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/jR91oXYV_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/jTbvVbkUaPM_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/VYWWsld6ibI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/cBNVcBk3rjg_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/vBwKQfJYG1Q_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/7KXPekwe_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/NvYo6CS_i_A_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/OakN3f1N_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/tILABXoHE7s_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/a\u030a\u2568\u00bf\u2568\u2510\u2564c\u0327\u2568\u00bd\u2568i\u0301\u2564a\u030a\u2568\u20a7\u2568\u2556,\u2564e\u0302\u0393u\u0302\u00e6\u2568\u00e6\u2564a\u0308\u0393o\u0300\u00a5\u2568\u00ac\u2564c\u0327\u2568\u00bd\u0393o\u0300o\u0300\u2564a\u0308\u0393o\u0308E\u0301\u2568\u2592\u2564a\u0300\u0393u\u0302\u00e6\u2568\u0192\u2564a\u0308\u0393o\u0300\u00a5\u2568\u2310\u2564a\u0308\u0393o\u0300o\u0300\u0393o\u0300\u00e6\u2564a\u0308\u0393o\u0300\u00e6\u2568u\u0302\u2564a\u030a\u2568O\u0308\u2568u\u0301\u2564a\u030a\u2568\u00ab\u0393o\u0300o\u0301\u2564c\u0327\u2568\u00bd\u0393o\u0308n\u0303\u2564a\u030a\u2568\u20a7\u2568\u2561\u2564a\u0308\u0393o\u0300u\u0300\u2568\u20a7\u2564a\u0308\u0393o\u0300\u00e6\u2568\u00a3\u2564a\u030a\u2568\u2561\u0393o\u0300\u00a5\u2564e\u0302\u0393o\u0300u\u0302\u0393o\u0308e\u0301\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u0300\u2568\u20a7\u0393o\u0300u\u0300_urlgot_254.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/hP8CJJcx_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/o9sRXy5r_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/videoplayback_95.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/0NWz-01A2yk_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/DAMfrqpC_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/API3q8TBGu4_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Y-TiUAODEYw_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/dDNWfVPw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/aIg9Yb0O7Hg_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/CfPgoKqk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/7R1m3V8C30g_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/pKOUG5AqLpY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_6-B11R9FJM_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/11vr9Jho_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/4HH7yMU8y9A_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/oIEZ45OCmAw_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/umOs1WLBkuo_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/wetyh_1223.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/H_VQJU0Bqpc_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/0H2s9UJcNJ0_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/XPG8GqrH_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/24E0xYYUz44_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/gnBmOf7v_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/K6WRP2xi_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/z1WyVUv8_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YaWxiAtCwxE_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/c7j3qEqO_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/HW48LUZKOL4_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/UWmcbEyn_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/on2HIPgB_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/a7gBQaAFEtw_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/8VqTmuq4HcI_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/r8PX3ZJ1_II_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/kOp57sQKMPY_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/T56HlypCEyU_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/iqAmk7ES_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/McDxnU7x_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/DHhyNrXr_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/vwQvNOlX_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/V726w0IKCp4_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/gnBmOf7v_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/J2Am3J0z_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/X6V5o-uCYF4_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/GgT095uX_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/wxdRVAZk_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/4RqDG4I4iAk_8.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/uGGFPY75IYQ_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/E2gqgFNyPL8_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/tIHY2ZFQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/mVAv7aB5_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/H1AzC-GyKto_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/4HH7yMU8y9A_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/uWQG2hQT_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Gr3ikl6A2bE_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/K_7hT4N2QCE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/H1AzC-GyKto_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/1ahhhDBQHxg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/KxOHVkVQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/8mxsp2RTU6M_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/iki0PAvq_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/oDWNiATJ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/aIg9Yb0O7Hg_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/0AvTZRYx_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PlHzsigAFas_7.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/4RqDG4I4iAk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/fMmvH1Fa_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/CKzrrb7E_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/as4zD6d86q0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/AszvEN7z_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/8pKKdS7rhXo_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/gJDvtfRrM7k_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/AsGAgf8U2rk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/kOp57sQKMPY_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_6-B11R9FJM_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/6b254l7P_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/4RqDG4I4iAk_7.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/\u00e6\u2564a\u030a\u0393u\u0302\u00c6\u2568N\u0303\u2564a\u0300\u2568\u2524\u0393o\u0308n\u0303\u2564a\u0300\u0393o\u0300o\u0300\u2568\u00c6\u2564a\u030a\u0393o\u0300\u00a3\u2568\u255b\u2564e\u0308\u2568\u00bf\u0393o\u0308e\u0301\u2564a\u0300\u2568\u00a3\u0393o\u0300\u00e6\u2564e\u0308\u2568u\u0301\u2568\u00bc\u2564c\u0327\u2568\u00bd\u2568\u00c6\u2564e\u0308\u2568N\u0303\u2568u\u0300\u2564a\u030a\u0393u\u0302o\u0302\u0393o\u0308e\u0301\u2564e\u0308\u2568\u2310\u2568u\u0300\u2564a\u030a\u2568\u00a1\u2568i\u0301\u2564a\u030a\u2568\u00ac\u0393o\u0308n\u0303\u2564a\u0300\u2568U\u0308\u2568\u00bd\u2564a\u0308\u0393o\u0300\u00e6\u2568\u00a2\u2564a\u0308\u0393o\u0300u\u0300\u0393o\u0300o\u0301\u2564c\u0327\u2568\u00bd\u2568i\u0301\u2564a\u030a\u2568\u20a7\u2568\u2556\u2564e\u0302\u2568\u2556\u2568u\u0302\u2564e\u0308\u2568\u2593\u2568i\u03012_urlgot_138.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/NvYo6CS_i_A_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/gR4OsEPl894_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/MX77f2TD_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/X14e9Fwxa8w_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/i5xJxtv4gXs_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/La60qonu_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Y-TiUAODEYw_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/kExp3yhspR0_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/FSaZ8wiFw8Q_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/dOM7frJMFbc_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/GhZRf4GIw0w_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Pe1uIhp4dAQ_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/xYWhwcqL_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/4yTlGiDoxBo_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/VnDOPZls_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/RTCFGASH_579.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/8SWZq5we_fk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/HYkbCvPj_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/vQKHxtrdEHM_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/MBxCX6pw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/gHcG_c1i4uE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Assault005_x264_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Assault009_x264_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/zuCTuKvj_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/sadsa_960.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/grxri53x_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/4RgIlSIB_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/bK1saynI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ULiIpQ6s_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/3qsou7p57Nk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/asdasda_113.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/HtbVjsRA_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/8pKKdS7rhXo_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/3Edebh8P_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/DRlOjUNi_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/xxIkl4Ue_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/i5xJxtv4gXs_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/lmfaDmCCRoY_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/a7gBQaAFEtw_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/KQTiHlA11fM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Ou8ssKOQzI0_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/1dsLuL5Lvbc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/6n48sGUq_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/kExp3yhspR0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/mHY487R6_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/8pKKdS7rhXo_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/L9tYVvJY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/uu3SB2L1_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/3OKArbzg1uc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/2gkuUVq1_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/JWFfsHEG_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/6TDF_13.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/RYFG_779.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/i5xJxtv4gXs_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Lui5zaon_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/CqJB8ZWLZ-o_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/RNOSWjgC_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/GodUly2k_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/V726w0IKCp4_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/fSE4L50n_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/JwTPruSFTjk_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/KLEwMKTN_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/mbW7VkAf6Yk_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/dOo2X5wR_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/i5xJxtv4gXs_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/qrWTk-2a13o_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/0_DzLlklZa0_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/rn7Qjaj9_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/DjLWv5mr_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/b6XfVAZC9Zs_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/rRbZUKgk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/tILABXoHE7s_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/8SWZq5we_fk_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/p19HiyCX7EQ_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/DrKgJwIv_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/aKK0B4kpKZA_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/H1AzC-GyKto_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/l4gqDHx9_dI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/vBwKQfJYG1Q_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/JPIeYvRgo6I_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/_fPfNbHM16M_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/V726w0IKCp4_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/F7W6PQ3V3y8_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YaWxiAtCwxE_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/\u2568\u00a1\u0393o\u0308E\u0301\u2564a\u0300\u2568\u0192\u2568\u2557\u2564a\u030a\u2568\u00a1\u2568\u2561\u2564a\u0300\u0393o\u0300o\u0300\u2568\u255b\u2564a\u030a\u0393o\u0308n\u0303\u0393o\u0300\u00a2\u2564a\u030a\u2568O\u0308\u2568u\u0301\u2564a\u030a\u2568\u00ab\u0393o\u0300o\u0301\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u0308\u0393o\u0300o\u0300\u2568E\u0301\u2564c\u0327\u2568\u2556\u2568o\u0301\u2564a\u030a\u2568\u00bc\u2568O\u0308\u2564a\u0308\u0393o\u0300\u00e6\u0393o\u0300\u00e6\u2564e\u0302\u2568\u2556\u2568\u00e6\u2564a\u030a\u2568\u255c\u0393o\u0300u\u0300\u2564c\u0327\u2568\u2561\u2568\u00ab\u2564a\u0308\u0393o\u0300\u00e6\u2568u\u0302\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564c\u0327\u2568\u00bd\u2568i\u0301\u2564a\u030a\u2568\u20a7\u2568\u2556\u2564a\u030a\u2568\u00a2\u2568\u00a5\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u030a\u2568o\u0302\u2568\u2555\u2564c\u0327\u2568o\u0302\u2568y\u0308\u2564c\u0327\u2568n\u0303\u0393o\u0300u\u0300\u2564e\u0308\u2568\u00a1\u2568\u2593\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00e6_urlgot_224.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/sadsa_959.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Pe1uIhp4dAQ_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/QkqaGJ9x_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YL-qwpTMjzk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/BpargJW29Wo_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/4yTlGiDoxBo_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/hbTlgnTw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/oYFVr2kK_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/mX4cQM1xMFc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/-1l5631l3fg_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/rSumd9HEmrA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/DIsQwAdR8MI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/G9uNZGcK_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/NpznjZe7A2M_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/6Dej3-k3MRE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/0vasozvJYvk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/YQkE7oOf_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/b9I5dDvH_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/tILABXoHE7s_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/niXRLeON_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/gR4OsEPl894_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/F7W6PQ3V3y8_10.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/HVSv9sgz2ZI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/fwEk96k8g_I_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_13.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YaWxiAtCwxE_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/uAKRFGFR_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/jTbvVbkUaPM_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/551_wlV44GU_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/DZdLP0rd_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/d3WwO8eM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/0TFi8D8IBg4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/\u0393o\u0300o\u0300\u2568\u00a2\u2564e\u0308\u2568\u2524\u2568a\u0301\u2564a\u0300\u2568\u20a7\u2568o\u0300\u2564a\u0308\u0393o\u0300o\u0300\u2568E\u0301\u2564c\u0327\u0393o\u0300\u00a2\u2568\u2524\u2564a\u0300\u0393u\u0302\u00e6\u2568\u0192\u2564a\u0308\u0393o\u0300\u00a5\u2568\u2310\u2564a\u030a\u2568O\u0308\u2568u\u0301\u2564a\u030a\u2568\u00ab\u0393o\u0300o\u0301\u2564a\u030a\u2568\u00aa\u2568\u00ba\u2564a\u030a\u2568\u255b\u0393o\u0308n\u0303 \u2564e\u0302\u2568E\u0301\u2568\u00e6\u2564a\u030a\u2568\u00a1\u0393o\u0308E\u0301\u2564c\u0327\u2568\u00ab\u2568\u255d\u2564e\u0308\u2568\u00ba\u0393o\u0308n\u0303\u2564a\u0300\u2568\u0192\u2568i\u0301\u2564e\u0308\u2568\u2502\u2568\u2310\u2564a\u0308\u0393o\u0300\u00e6\u2568u\u0302_urlgot_279.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/JsjF2OSJ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/sIbVwIO0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/iquSbj5Wqj0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/JxpNuQop_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/PJDdPv2b9-s_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/I-x0G5pAan0_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/R1A_AxUKosk_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/nBO2Wlr3LhU_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/ECoMcgjR_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/vQKHxtrdEHM_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Suv_mMs8J9g_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Ile3EVQA_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/f50PQz7mXds_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/DTq6Gu30-uA_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/AkTZX27QhjE_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/DTq6Gu30-uA_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/jgjAKGZW_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_10.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/a2kw3cfb_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/wMgaVgMG_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/HVSv9sgz2ZI_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ZIj9BzT4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/s-jW4cyavW0_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/vQKHxtrdEHM_7.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/HW48LUZKOL4_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/X6V5o-uCYF4_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/JBRqNBaP_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/3Vw7MoNBgx4_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/umOs1WLBkuo_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/oW8ySS0rN4Y_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/fRYqXRRcqCs_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/aoFX2ZCB_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ypdSZICv_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/OAfV0xPIhZw_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/kExp3yhspR0_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/JPIeYvRgo6I_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/oDGm-DOOyI4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/R1A_AxUKosk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/uyeWsodv_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/CqJB8ZWLZ-o_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/bqZo64e6_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/o9sRXy5r_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/TKBcD3J9Cc8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/_q5Nwh4Z6ao_4.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/lx4TN9dS_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/RPESrVE2_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/XQR0CvyY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/7QgVKRHB_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/jmZqmYnH_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/G3E1YP6agWs_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/0YbzxGPE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/PNoO9WGJ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/lmfaDmCCRoY_7.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/cJvLTWGs-SE_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/FZDDNtcaBcw_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/RfqBhe5z_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/oVMhWJIpHnc_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/N1Q9v-saJ_g_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/dt8YUGoOSgQ_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Q876qiBJYfA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/24E0xYYUz44_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/-1l5631l3fg_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/gJDvtfRrM7k_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/0lHQ2f0d_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/8SWZq5we_fk_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/truutrdf_1085.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/a7D2i0HTXGM_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/qnpure5G_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/LqW9A21g_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ykI6keNQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/s-jW4cyavW0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/rfthfd_537.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/asdasda_112.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Pe1uIhp4dAQ_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/3OKArbzg1uc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/QaIY5Au8yOc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/a2qLzOu_n0s_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/4RqDG4I4iAk_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/EBwt3Thb_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/ThiaJUQ8_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/UFA7LVk0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/SCnBiAteLVI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/pr8yRPMO_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/FZDDNtcaBcw_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/MvYkXHIi_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/1A3zEkCHBl8_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/ug2tQMG8DC0_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/f50PQz7mXds_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YaWxiAtCwxE_8.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/aKgSasWRJ2s_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/24E0xYYUz44_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/zHRkgmIT_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/6Dej3-k3MRE_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/videoplayback (2)_66.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Fc45rUKM_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/jTbvVbkUaPM_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/jTbvVbkUaPM_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/C4SQF-UZzkA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/RbpXgk5M1S0_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/y4njAG00_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/ksdkojifes_416.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/RYFG_778.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/uXf4C-YwbtM_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/e4U3gEDEB58_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/CBfRtxkO1bE_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/b6XfVAZC9Zs_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/p9d6QmKh_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/T56HlypCEyU_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/9C_LQa7nnFg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/HUuRelBW_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/GtGAcKxn_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/kMI2JME3Aag_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Fc45rUKM_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/xrlCdUaagHY_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_9.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/HW48LUZKOL4_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/1QixA5m2_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/wgdTpJTo_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/24E0xYYUz44_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/oDGm-DOOyI4_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/cAp5A44HRS8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/4Fqxw7Nl_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/oByKgGBL_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/vBwKQfJYG1Q_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/QCgEbCBH_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/3GUaHts0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/truutrdf_1084.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/wKMXI2vp_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/VfDyc4ORBSI_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/NvYo6CS_i_A_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/4yTlGiDoxBo_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/3SS0E4SmTk8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/H_VQJU0Bqpc_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/iquSbj5Wqj0_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/3OKArbzg1uc_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/wXHEbfck_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/JwTPruSFTjk_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/BCVBVC_264.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/7qtRgyFsk3s_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/xTCvMktQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/PFw7SeFOD04_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/truutrdf_1082.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/_fPfNbHM16M_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/FPU7QpO4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/OCseFRss_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/bqZo64e6_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/IGCZWiP8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/\u2568\u0192\u2568i\u0301\u2564a\u0300\u0393o\u0300\u00e6\u2568\u00ba\u2564a\u0300\u2568\u0192\u2568i\u0301\u2564c\u0327\u2568n\u0303\u2568\u00bb\u2564c\u0327\u2568\u2591\u2568\u00a5\u2564a\u0308\u0393o\u0300\u00e6\u0393o\u0300\u00e6\u2564a\u0308\u0393o\u0300\u00e6\u2568\u00a2\u2564a\u0308\u0393o\u0300u\u0300\u0393o\u0300o\u0301\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u030a\u2568O\u0308\u2568\u00a2\u2564c\u0327\u2568\u00bc\u2568\u00bb\u2564c\u0327\u2568\u00a2\u2568\u2591\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00e6_urlgot_122.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/qmvilMkD57M_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/_q5Nwh4Z6ao_6.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/6TDF_12.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/i2sLegg2JPA_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/gNIohJfdvEc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/muJDFQqbbmA_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/U-rD98WfBYs_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/DC10fyQgNqo_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/mbW7VkAf6Yk_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/iHUwZBSx_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/iRnSE1TL_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PlHzsigAFas_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/uKFI67bUzfg_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/1A3zEkCHBl8_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/SGntTioECg4_999.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/kMI2JME3Aag_4.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/p19HiyCX7EQ_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/CqJB8ZWLZ-o_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/a7gBQaAFEtw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/3kpviz7lAMY_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/BpargJW29Wo_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/reg_495.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/UvLAudRA91Y_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/kExp3yhspR0_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/q78eIX56_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/p19HiyCX7EQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/P8jyDT3M_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/nNUeqFgG_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/1O4KGHbRt3M_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/fwEk96k8g_I_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Xhh2ONc7_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/JPMLt2ZH_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/pKOUG5AqLpY_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Kx5lWLPZ0Y0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/G0rgy9Ts_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/xKq3hlefCUI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/jOZLjdSi_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/0vasozvJYvk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/f9jcrHqO_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/uz4dXoN5_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/mVTcBPrjh-E_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/eNoGYdL1_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/u2Lkzfb0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/3SS0E4SmTk8_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/JPIeYvRgo6I_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/zuCTuKvj_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/TYsebroPeGY_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/wY7Om5cW_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/gHcG_c1i4uE_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/K6WRP2xi_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/EtRfZ2KP_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/nNUeqFgG_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/aIg9Yb0O7Hg_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/_TwPzPRK7dc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/golJWJCak1k_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Wby1vUy8aYI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/7qtRgyFsk3s_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/rfthfd_536.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/0xoSMgad_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/rp9hJAQE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/fwEk96k8g_I_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/hrBh5x_3hW0_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Q1ycSrzoM2c_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/BpargJW29Wo_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Mi4nMB8AHxI_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Ou8ssKOQzI0_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/3OKArbzg1uc_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/F7W6PQ3V3y8_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/3djtKN3k_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/VjDGXzWt_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/a39igxDY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ep1_I0f-u7g_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/kMI2JME3Aag_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/V3EI1n_7JwU_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Vd27cYFthms_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/tILABXoHE7s_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/\u00e6\u2564a\u030a\u0393u\u0302\u00c6\u2568N\u0303\u2564a\u0300\u2568\u2524\u0393o\u0308n\u0303\u2564a\u0300\u0393o\u0300o\u0300\u2568\u00c6\u2564a\u030a\u0393o\u0300\u00a3\u2568\u255b\u2564e\u0308\u2568\u00bf\u0393o\u0308e\u0301\u2564a\u0300\u2568\u00a3\u0393o\u0300\u00e6\u2564e\u0308\u2568u\u0301\u2568\u00bc\u2564c\u0327\u2568\u00bd\u2568\u00c6\u2564e\u0308\u2568N\u0303\u2568u\u0300\u2564a\u030a\u0393u\u0302o\u0302\u0393o\u0308e\u0301\u2564e\u0308\u2568\u2310\u2568u\u0300\u2564a\u030a\u2568\u00a1\u2568i\u0301\u2564a\u030a\u2568\u00ac\u0393o\u0308n\u0303\u2564a\u0300\u2568U\u0308\u2568\u00bd\u2564a\u0308\u0393o\u0300\u00e6\u2568\u00a2\u2564a\u0308\u0393o\u0300u\u0300\u0393o\u0300o\u0301\u2564c\u0327\u2568\u00bd\u2568i\u0301\u2564a\u030a\u2568\u20a7\u2568\u2556\u2564e\u0302\u2568\u2556\u2568u\u0302\u2564e\u0308\u2568\u2593\u2568i\u03012_urlgot_141.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/snhUvpXC_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Assault010_x264_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/rbByyS4o_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/l4gqDHx9_dI_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/QUGT4a6qcJs_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Vd27cYFthms_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/l4gqDHx9_dI_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/4x9VdiCc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/emGsAcqs_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/9ErNHIovPDI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/p1bUxYeJ_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/OznqyUJq_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/JPIeYvRgo6I_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/H68yvSdp_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/s3gaPKuW_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/tIvvuvuJFYc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Ri_poPbOu-k_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/XwiwESMn_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/fHOVzWgX_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/aQysMqg0K7M_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/G3E1YP6agWs_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/fvtpgsrF_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/bQHNsRpQOIE_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/dBllnaSKVfQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Am9mUxPTvK4_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/F7W6PQ3V3y8_11.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/NPeKBgURcxI_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/91TniI0y_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/4yTlGiDoxBo_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/JPIeYvRgo6I_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/8SWZq5we_fk_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/lmfaDmCCRoY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/vQKHxtrdEHM_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/J2rsCgMC_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/CBfRtxkO1bE_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/HVSv9sgz2ZI_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/c1PJngmt_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/b6XfVAZC9Zs_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/DTq6Gu30-uA_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Qqfn1urQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/XpQkd2Ug_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/4RqDG4I4iAk_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/FWsNU4WI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/0TP13Nyn_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/LMNJJere_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/b6XfVAZC9Zs_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/bdZ7ubago6I_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/HVSv9sgz2ZI_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/yDKfgkb2_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/TYsebroPeGY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/3CQi0ZCCHvc_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/C8wt47cphU8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Ae3RYgGF_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/kOp57sQKMPY_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/truutrdf_1083.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/5zVqOS0l_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/SjJEt0drQZs_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/LLo_TXIz5-g_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/mX4cQM1xMFc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/jTbvVbkUaPM_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/kMI2JME3Aag_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/as4zD6d86q0_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/cy1gi3ZJb_c_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/pHiqIppg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/MzcX84QCuE8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/gR4OsEPl894_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/C4SQF-UZzkA_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/PJDdPv2b9-s_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/F7W6PQ3V3y8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/K6WRP2xi_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/cBNVcBk3rjg_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/8SWZq5we_fk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/X6V5o-uCYF4_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/DTq6Gu30-uA_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/mx0UXBFc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/UvLAudRA91Y_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/ThiaJUQ8_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/gk0v57Xn_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/jXrwQsZJ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/-1l5631l3fg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/1dsLuL5Lvbc_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/jILBnY3lB2Q_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Q876qiBJYfA_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/cBNVcBk3rjg_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/3kpviz7lAMY_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/dxzvtJ4gPC0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/HodGUj8s_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/i7MJRWrW_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/erwyrhd_337.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/oDGm-DOOyI4_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/24E0xYYUz44_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/kMI2JME3Aag_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Jq8neqBlL2Y_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/jILBnY3lB2Q_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/vQKHxtrdEHM_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/VYWWsld6ibI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/kOp57sQKMPY_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/AF4Rk1I2_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/6Dej3-k3MRE_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/ug2tQMG8DC0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Tzn3HwZD_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PlHzsigAFas_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/NvYo6CS_i_A_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/0GGPb4iO_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/z19nkHMw_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Xh6FNqKDMak_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/cURNFrn5_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/dt8YUGoOSgQ_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/p19HiyCX7EQ_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/\u2564a\u0300\u0393o\u0300\u00e6\u2568\u00ba\u2564e\u0308\u2568u\u0300\u2568\u00a3\u2564a\u030a\u2568O\u0308\u2568u\u0301\u2564a\u030a\u2568\u00ab\u0393o\u0300o\u0301\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564a\u0300\u2568\u00a5\u0393o\u0308n\u0303\u2564a\u0300\u0393o\u0300\u00a5\u2568N\u0303\u2564a\u0300\u2568\u0192\u2568i\u0301\u2564a\u030a\u2568N\u0303\u0393u\u0302\u00e6\u2564a\u0300\u2568a\u0301\u2568\u00a5\u2564c\u0327\u2568n\u0303\u0393o\u0300u\u0302\u2564a\u0300\u2568\u255c\u2568a\u0301\u2564a\u0300\u2568u\u0300\u0393o\u0300\u00e6\u2564a\u030a\u2568O\u0308\u2568\u00a2\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564a\u030a\u2568\u00bf\u2568\u2510\u2564a\u0308\u0393o\u0300u\u0300\u2568E\u0301\u2564a\u0308\u0393o\u0300u\u0301\u2568y\u0308\u2564a\u0300\u2568\u20a7\u2568\u00bb\u2564a\u0300\u2568\u00bd\u2568\u2591\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00bb\u2564c\u0327\u2568\u00bd\u2568i\u0301\u2564a\u030a\u2568\u20a7\u2568\u2556\u2564a\u030a\u2568\u00a2\u2568\u00a5\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u0300\u2568o\u0300\u2568\u2555\u2564c\u0327\u2568\u2555\u2568\u00a2_urlgot_220.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/K_7hT4N2QCE_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/6mrIIcAQ2fI_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/b6XfVAZC9Zs_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/rSGIFH7n_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/6TDF_14.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Fk3lg4wG_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/4RqDG4I4iAk_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/nNUeqFgG_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/mX4cQM1xMFc_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/ZnRk8nWJ548_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/3SS0E4SmTk8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/oW8ySS0rN4Y_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/dt8YUGoOSgQ_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/0lHQ2f0d_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/qrWTk-2a13o_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/sLOqgf6N_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/g9nMwbpZ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/umOs1WLBkuo_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/dP20avzQAf8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/oLs9ckoV_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/0lHQ2f0d_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/TSHiCcMS_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/36zWWHlldS8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/YC51sSdT_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/ug2tQMG8DC0_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/jj9SJGft_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/s83GiLts_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/DC10fyQgNqo_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/UIsigi4O-sI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Y4KiQpCP_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Er-sOPbvRVI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/4fY0Iv4t_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/xtA4owfr_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Fighting014_x264_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/wetyh_1208.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/oIEZ45OCmAw_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/bd48s5BpoGY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/2hQMRq06NJs_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/okA8k7rF_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/RGIpCpdlzI8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/3CQi0ZCCHvc_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/2sy_eLpH-PI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/R1A_AxUKosk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/OAFsSiyX_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/cy1gi3ZJb_c_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/MhiGg6f7_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/truutrdf_1087.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Ri_poPbOu-k_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/sq03O3JL_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/F7W6PQ3V3y8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/dOM7frJMFbc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/WHNtrI7MEUg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/tXk2yvmq_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/aKgSasWRJ2s_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/uhTalZ00_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/kFbpQrq2_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/4yTlGiDoxBo_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Hsvzcq2l_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/5QqDgtwEQsI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/LSJPhJTB_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/RTCFGASH_573.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_11.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/4HH7yMU8y9A_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/QaIY5Au8yOc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/La9lzohO_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/trhfd_1017.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/lmfaDmCCRoY_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/videoplayback (1)_54.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/SCnBiAteLVI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/4yTlGiDoxBo_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/RGIpCpdlzI8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/89UQqPuR4Q4_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/trhfd_1016.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/dOM7frJMFbc_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Isob76kh_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ootage (_TwPzPRK7dc)_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/0NqPsSHdri8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/5RayT2Vy0EA_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/fNy9LoED_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/fK7CSrQ6OpM_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/videoplayback_93.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/6mrIIcAQ2fI_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/oVMhWJIpHnc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/lmfaDmCCRoY_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/JRL5Vvql_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/dRlBBYvf_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/UvLAudRA91Y_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/qrWTk-2a13o_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/WHNtrI7MEUg_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/gHcG_c1i4uE_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/f50PQz7mXds_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/wetrew_1195.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/u1r8f71c_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/FZDDNtcaBcw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/H1AzC-GyKto_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/vQKHxtrdEHM_9.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/JD9JJbiJ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/F7W6PQ3V3y8_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/jILBnY3lB2Q_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/RTDSFDSA_675.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/0_DzLlklZa0_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/oW8ySS0rN4Y_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/jTbvVbkUaPM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Q1ycSrzoM2c_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/\u2564a\u0300\u2568\u00bd\u0393o\u0300\u00a3\u2564e\u0302\u2568\u255c\u2568\u2562\u2564a\u0300\u2568\u2510\u2568\u00bb\u2564a\u030a\u2568\u00ac\u0393o\u0308n\u0303\u2564a\u0300\u2568U\u0308\u2568\u00bd\u2564a\u030a\u2568\u255b\u0393o\u0308n\u0303\u2564a\u030a\u2568O\u0308\u2568u\u0301\u2564a\u0300\u2568\u2561\u0393o\u0308e\u0301\u2564a\u0300\u2568\u2557\u2568\u00a3\u2564c\u0327\u2568U\u0308\u2568\u2510_urlgot_210.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/o9sRXy5r_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/gR4OsEPl894_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/vBwKQfJYG1Q_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/b6XfVAZC9Zs_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/asdasda_109.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/s-jW4cyavW0_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/IynvwHe9W3U_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/a7gBQaAFEtw_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Jq8neqBlL2Y_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/WfjOB1Vq_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PlHzsigAFas_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Am9mUxPTvK4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/EDaOod1H_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/SXd2yu2LHv0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Cce4ogHp_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/0vasozvJYvk_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/AbD9xwut_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/aIg9Yb0O7Hg_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/CBfRtxkO1bE_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/jILBnY3lB2Q_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/IynvwHe9W3U_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/sadsa_956.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/bzw-HKuuQbg_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/aQysMqg0K7M_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/lNAzMZFI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/V726w0IKCp4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/dOM7frJMFbc_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ljLg4lFbS0Y_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/NxtwlqSnLbY_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/SmBrtaGJ_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/rfthfd_535.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/3kpviz7lAMY_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/BUjGBAPb_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/4jZvTj4j_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_RziL1Ds6xU_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Wby1vUy8aYI_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/bQHNsRpQOIE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/TKBcD3J9Cc8_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/HVRUChVh_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/1O4KGHbRt3M_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/a7gBQaAFEtw_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/9nFtxkJ7ywg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_RziL1Ds6xU_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/9qjOCoE7_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Ri_poPbOu-k_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/BKtajPcB_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Jt4WbOZeT7s_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/86lUShJD_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/NEUya2Rr_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PJDdPv2b9-s_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/JJG0bHPur50_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/F7W6PQ3V3y8_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YL-qwpTMjzk_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/6hots6jj_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/88ndrvAZpE8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/l4gqDHx9_dI_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/erwyrhd_338.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/PlHzsigAFas_8.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Wby1vUy8aYI_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/8MuRpAyP_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/XVfkS6rM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/iTs901V6_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/SVdz24hD_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/MmUtpm6Z_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/GafFu4IZtIA_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/RYFG_774.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/kLHNW0uRutY_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/gR4OsEPl894_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/C4SQF-UZzkA_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/dkTzP0SB_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/zbg2jsE4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/0H2s9UJcNJ0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/xKq3hlefCUI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/OTVE3eLAuUM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/i5xJxtv4gXs_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/tILABXoHE7s_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/X0fP5VQMrbg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Fc45rUKM_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/gNIohJfdvEc_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/1dsLuL5Lvbc_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/OU7AM5fv_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/aGfwZ3E4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/\u00a1\u2564a\u0308\u0393o\u0300\u00e6\u0393o\u0300\u00e6 \u2564e\u0308\u0393o\u0300u\u0300\u2568i\u0301\u2564a\u030a\u2568\u00ab\u2568\u00a1_37.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/1OXrIaQK_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PlHzsigAFas_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/6mrIIcAQ2fI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/E2gqgFNyPL8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/R1A_AxUKosk_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/8VqTmuq4HcI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Assault009_x264_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/c1bRFt0x_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/DHhyNrXr_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/gR4OsEPl894_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/RbpXgk5M1S0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/p1bUxYeJ_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/K4700BuM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/AkTZX27QhjE_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/vQKHxtrdEHM_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/fsVC-FnnklU_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/THqDidIr4Xs_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/bpbiA2sr_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Fn4sSVbO_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/q2yEYFD5_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/1O4KGHbRt3M_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/8U6x0VMW_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/E2gqgFNyPL8_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/eifiXLWYul8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/7R1m3V8C30g_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/DTq6Gu30-uA_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/24E0xYYUz44_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/4RqDG4I4iAk_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/sy7BoRGE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/6Dej3-k3MRE_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/videoplayback (2)_74.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/DWEBHWM9_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/SaIUKN4N_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/1r0Wz04q_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/fwEk96k8g_I_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/as4zD6d86q0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/EtRfZ2KP_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/VbwTMJroTbI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/ThiaJUQ8_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/IynvwHe9W3U_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/kLHNW0uRutY_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/X0fP5VQMrbg_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/GKsvH_pVNQU_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/g3QdfSDk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/aQysMqg0K7M_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/LLo_TXIz5-g_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/i5xJxtv4gXs_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/oVMhWJIpHnc_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/3kpviz7lAMY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/9haGKtHJ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/_q5Nwh4Z6ao_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/8PuNOqvh_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/cAp5A44HRS8_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/API3q8TBGu4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/0_DzLlklZa0_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/xKq3hlefCUI_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YaWxiAtCwxE_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/_q5Nwh4Z6ao_5.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/RTDSFDSA_674.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YaWxiAtCwxE_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/2KMf6p5Q_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/pqvGKGz7_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/9C_LQa7nnFg_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Yxz9WncB_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/bUaC34RU_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/HVSv9sgz2ZI_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/BCVBVC_263.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/NPeKBgURcxI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/7R1m3V8C30g_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/vnUS5WN7_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/z1WyVUv8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/rfthfd_534.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/kOp57sQKMPY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/UQ42UqFJ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/mRqg-WXiR7Q_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/WW8zIoiZ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/4RqDG4I4iAk_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/a7gBQaAFEtw_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Ou8ssKOQzI0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/s-jW4cyavW0_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/OTVE3eLAuUM_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/R1A_AxUKosk_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/F7W6PQ3V3y8_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/gnBmOf7v_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/HvfhYJ8b_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/H_VQJU0Bqpc_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/POGFN_432.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/9uvZbSsy_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/GKsvH_pVNQU_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/C7Ty4ui5_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/vQKHxtrdEHM_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/t2z75yT2S_M_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/ajJRyYZUEtA_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/88ndrvAZpE8_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/aQysMqg0K7M_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/kExp3yhspR0_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/uXf4C-YwbtM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/GZWxDB1c_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/1tU4kxa51vw_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/GafFu4IZtIA_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/o8sEvktx_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/-1l5631l3fg_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PFw7SeFOD04_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/PlHzsigAFas_11.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/NxtwlqSnLbY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/vu6lIsQm_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/pKOUG5AqLpY_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/z1WyVUv8_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/tuQyUHkOpdk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/nBO2Wlr3LhU_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/dHEI4OkhC64_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/itstEXVr_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/bdZ7ubago6I_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/FSaZ8wiFw8Q_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Jq8neqBlL2Y_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/RFAA8QO7_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/HtbVjsRA_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/dPV9BZrq_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/0H2s9UJcNJ0_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/BpargJW29Wo_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/NPeKBgURcxI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/6TDF_15.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/i4OubIZo_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/\u2568\u0192\u2568i\u0301\u2564a\u0300\u0393o\u0300\u00e6\u2568\u00ba\u2564a\u0300\u2568\u0192\u2568i\u0301\u2564c\u0327\u2568n\u0303\u2568\u00bb\u2564c\u0327\u2568\u2591\u2568\u00a5\u2564a\u0308\u0393o\u0300\u00e6\u0393o\u0300\u00e6\u2564a\u0308\u0393o\u0300\u00e6\u2568\u00a2\u2564a\u0308\u0393o\u0300u\u0300\u0393o\u0300o\u0301\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u030a\u2568O\u0308\u2568\u00a2\u2564c\u0327\u2568\u00bc\u2568\u00bb\u2564c\u0327\u2568\u00a2\u2568\u2591\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00e6_urlgot_123.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/wetyh_1205.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/dOM7frJMFbc_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/u1r8f71c_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Pe1uIhp4dAQ_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/lUjx4FXvv34_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Gr3ikl6A2bE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/p1bUxYeJ_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/16O0PIQP_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/RTDSFDSA_673.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/cAp5A44HRS8_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PFw7SeFOD04_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/E0Huf4Qi0JE_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/xWBtjX00_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/yQWmI4e8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/9C_LQa7nnFg_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/\u00e6\u2564a\u030a\u0393u\u0302\u00c6\u2568N\u0303\u2564a\u0300\u2568\u2524\u0393o\u0308n\u0303\u2564a\u0300\u0393o\u0300o\u0300\u2568\u00c6\u2564a\u030a\u0393o\u0300\u00a3\u2568\u255b\u2564e\u0308\u2568\u00bf\u0393o\u0308e\u0301\u2564a\u0300\u2568\u00a3\u0393o\u0300\u00e6\u2564e\u0308\u2568u\u0301\u2568\u00bc\u2564c\u0327\u2568\u00bd\u2568\u00c6\u2564e\u0308\u2568N\u0303\u2568u\u0300\u2564a\u030a\u0393u\u0302o\u0302\u0393o\u0308e\u0301\u2564e\u0308\u2568\u2310\u2568u\u0300\u2564a\u030a\u2568\u00a1\u2568i\u0301\u2564a\u030a\u2568\u00ac\u0393o\u0308n\u0303\u2564a\u0300\u2568U\u0308\u2568\u00bd\u2564a\u0308\u0393o\u0300\u00e6\u2568\u00a2\u2564a\u0308\u0393o\u0300u\u0300\u0393o\u0300o\u0301\u2564c\u0327\u2568\u00bd\u2568i\u0301\u2564a\u030a\u2568\u20a7\u2568\u2556\u2564e\u0302\u2568\u2556\u2568u\u0302\u2564e\u0308\u2568\u2593\u2568i\u03012_urlgot_140.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/lI17Q0j3_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/NmNKzttk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/bzw-HKuuQbg_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Ma1iva6R_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/FrwBev61_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/6Dej3-k3MRE_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/DIsQwAdR8MI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/H1AzC-GyKto_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/K6WRP2xi_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/JwTPruSFTjk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/tUzd4cN2_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/uWH7kvNG_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/0lHQ2f0d_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YL-qwpTMjzk_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/4yTlGiDoxBo_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YL-qwpTMjzk_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/dP20avzQAf8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PlHzsigAFas_10.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/z7dOEJwUpVk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/bQHNsRpQOIE_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/\u2564a\u0300\u2568\u2524\u2568\u2563\u2564a\u030a\u2568\u2310\u2568\u00bb\u2564e\u0308\u2568u\u0302\u2568\u2557\u2564e\u0308\u2568\u2310\u2568\u2593\u2564a\u030a\u2568E\u0301\u2568\u2561\u2564e\u0302\u2568\u2555\u0393o\u0300\u00e6\u2564a\u0300\u2568\u255b\u2568\u2524\u2564a\u030a\u2568\u00ac\u0393o\u0308n\u0303\u2564a\u0300\u2568U\u0308\u2568\u00bd\u2564a\u0308\u0393o\u0300\u00e6\u2568\u00a2\u2564a\u0308\u0393o\u0300u\u0300\u0393o\u0300o\u0301\u2564A\u030a\u0393o\u0300\u00a5\u2568y\u0308\u2564a\u0300\u2568\u00a5\u2568\u00ab\u2564e\u0308\u2568u\u0300\u2568i\u0301\u2564a\u0300\u0393o\u0308e\u0301\u0393u\u0302\u00e6\u2564A\u030a\u0393o\u0300\u00a5\u2568O\u0308_17.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/d_93UNyiVM4_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/KQTiHlA11fM_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Cce4ogHp_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/dfsafsghg_326.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/0TFi8D8IBg4_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/HgwpC5Xx_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/gJDvtfRrM7k_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Wby1vUy8aYI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/lQ39ffan_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/s3gaPKuW_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/T56HlypCEyU_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/WPK4WLlc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/9Jss3rP1_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/e7tarNsO_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/1DwRGRND_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/lhxMVtH7_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/\u00e6\u2564a\u030a\u0393u\u0302\u00c6\u2568N\u0303\u2564a\u0300\u2568\u2524\u0393o\u0308n\u0303\u2564a\u0300\u0393o\u0300o\u0300\u2568\u00c6\u2564a\u030a\u0393o\u0300\u00a3\u2568\u255b\u2564e\u0308\u2568\u00bf\u0393o\u0308e\u0301\u2564a\u0300\u2568\u00a3\u0393o\u0300\u00e6\u2564e\u0308\u2568u\u0301\u2568\u00bc\u2564c\u0327\u2568\u00bd\u2568\u00c6\u2564e\u0308\u2568N\u0303\u2568u\u0300\u2564a\u030a\u0393u\u0302o\u0302\u0393o\u0308e\u0301\u2564e\u0308\u2568\u2310\u2568u\u0300\u2564a\u030a\u2568\u00a1\u2568i\u0301\u2564a\u030a\u2568\u00ac\u0393o\u0308n\u0303\u2564a\u0300\u2568U\u0308\u2568\u00bd\u2564a\u0308\u0393o\u0300\u00e6\u2568\u00a2\u2564a\u0308\u0393o\u0300u\u0300\u0393o\u0300o\u0301\u2564c\u0327\u2568\u00bd\u2568i\u0301\u2564a\u030a\u2568\u20a7\u2568\u2556\u2564e\u0302\u2568\u2556\u2568u\u0302\u2564e\u0308\u2568\u2593\u2568i\u03012_urlgot_139.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/_q5Nwh4Z6ao_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/80ySNph9_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/oAeudqZD_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/lmfaDmCCRoY_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Xr0T6ylW_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/RYFG_776.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/mVTcBPrjh-E_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/dOM7frJMFbc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/eUtGwBik_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/xQSbcaZp_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/DHhyNrXr_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/OAfV0xPIhZw_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/\u2568\u00a1\u0393o\u0308E\u0301\u2564a\u0300\u2568\u0192\u2568\u2557\u2564a\u030a\u2568\u00a1\u2568\u2561\u2564a\u0300\u0393o\u0300o\u0300\u2568\u255b\u2564a\u030a\u0393o\u0308n\u0303\u0393o\u0300\u00a2\u2564a\u030a\u2568O\u0308\u2568u\u0301\u2564a\u030a\u2568\u00ab\u0393o\u0300o\u0301\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u0308\u0393o\u0300o\u0300\u2568E\u0301\u2564c\u0327\u2568\u2556\u2568o\u0301\u2564a\u030a\u2568\u00bc\u2568O\u0308\u2564a\u0308\u0393o\u0300\u00e6\u0393o\u0300\u00e6\u2564e\u0302\u2568\u2556\u2568\u00e6\u2564a\u030a\u2568\u255c\u0393o\u0300u\u0300\u2564c\u0327\u2568\u2561\u2568\u00ab\u2564a\u0308\u0393o\u0300\u00e6\u2568u\u0302\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564c\u0327\u2568\u00bd\u2568i\u0301\u2564a\u030a\u2568\u20a7\u2568\u2556\u2564a\u030a\u2568\u00a2\u2568\u00a5\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u030a\u2568o\u0302\u2568\u2555\u2564c\u0327\u2568o\u0302\u2568y\u0308\u2564c\u0327\u2568n\u0303\u0393o\u0300u\u0300\u2564e\u0308\u2568\u00a1\u2568\u2593\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00e6_urlgot_223.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/trhfd_1018.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/PTy2vx8Ejas_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/PTy2vx8Ejas_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/cWJ92fkhME4_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/aIg9Yb0O7Hg_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/API3q8TBGu4_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/erwyrhd_340.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/lmfaDmCCRoY_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/oM-goKOVjeU_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/e4U3gEDEB58_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/jtzWSah-BZM_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/WCbsjDUV_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/tILABXoHE7s_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/vGCZpdPR_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/OAfV0xPIhZw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/umOs1WLBkuo_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/cy1gi3ZJb_c_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/BpargJW29Wo_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/wetyh_1204.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/videoplayback_92.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/ELL0jBUP_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/zuCTuKvj_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/BEoVUtDm_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/gzrwD4E5_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/_q5Nwh4Z6ao_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/i2sLegg2JPA_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/5z1f5blMBdk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/AEGjLggu_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/oqCIUYdq_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/THqDidIr4Xs_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/VfDyc4ORBSI_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/uNtsEcFR_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/asdasda_111.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/bzw-HKuuQbg_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/i2sLegg2JPA_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/ROiHwksPSrg_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/B3UdlWcs_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/x7iljhbM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/H_VQJU0Bqpc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Pe1uIhp4dAQ_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/CqJB8ZWLZ-o_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/trhfd_1019.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/5CwYc67y_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/d_93UNyiVM4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/a2qLzOu_n0s_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/qrWTk-2a13o_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/tzdvtHL7Akk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/E0Huf4Qi0JE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/xR1o8M5o_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/DThokDTW_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/\u2564a\u0300\u0393o\u0300\u00e6\u2568\u00ba\u2564e\u0308\u2568u\u0300\u2568\u00a3\u2564a\u030a\u2568O\u0308\u2568u\u0301\u2564a\u030a\u2568\u00ab\u0393o\u0300o\u0301\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564a\u0300\u2568\u00a5\u0393o\u0308n\u0303\u2564a\u0300\u0393o\u0300\u00a5\u2568N\u0303\u2564a\u0300\u2568\u0192\u2568i\u0301\u2564a\u030a\u2568N\u0303\u0393u\u0302\u00e6\u2564a\u0300\u2568a\u0301\u2568\u00a5\u2564c\u0327\u2568n\u0303\u0393o\u0300u\u0302\u2564a\u0300\u2568\u255c\u2568a\u0301\u2564a\u0300\u2568u\u0300\u0393o\u0300\u00e6\u2564a\u030a\u2568O\u0308\u2568\u00a2\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564a\u030a\u2568\u00bf\u2568\u2510\u2564a\u0308\u0393o\u0300u\u0300\u2568E\u0301\u2564a\u0308\u0393o\u0300u\u0301\u2568y\u0308\u2564a\u0300\u2568\u20a7\u2568\u00bb\u2564a\u0300\u2568\u00bd\u2568\u2591\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00bb\u2564c\u0327\u2568\u00bd\u2568i\u0301\u2564a\u030a\u2568\u20a7\u2568\u2556\u2564a\u030a\u2568\u00a2\u2568\u00a5\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u0300\u2568o\u0300\u2568\u2555\u2564c\u0327\u2568\u2555\u2568\u00a2_urlgot_221.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/pLb6Zimq_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/X3mPJLe9_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Mv3d3zJy_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/wxdRVAZk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/qEeRHumV_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/4RqDG4I4iAk_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/oDGm-DOOyI4_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/NSdXEN1l_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/wetyh_1206.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/0_DzLlklZa0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/fwEk96k8g_I_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/YaWxiAtCwxE_7.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/AkTZX27QhjE_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Y-TiUAODEYw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/3kpviz7lAMY_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/\u0393o\u0300o\u0300\u2568\u00a2\u2564e\u0308\u2568\u2524\u2568a\u0301\u2564a\u0300\u2568\u20a7\u2568o\u0300\u2564a\u0308\u0393o\u0300o\u0300\u2568E\u0301\u2564c\u0327\u0393o\u0300\u00a2\u2568\u2524\u2564a\u0300\u0393u\u0302\u00e6\u2568\u0192\u2564a\u0308\u0393o\u0300\u00a5\u2568\u2310\u2564a\u030a\u2568O\u0308\u2568u\u0301\u2564a\u030a\u2568\u00ab\u0393o\u0300o\u0301\u2564a\u030a\u2568\u00aa\u2568\u00ba\u2564a\u030a\u2568\u255b\u0393o\u0308n\u0303 \u2564e\u0302\u2568E\u0301\u2568\u00e6\u2564a\u030a\u2568\u00a1\u0393o\u0308E\u0301\u2564c\u0327\u2568\u00ab\u2568\u255d\u2564e\u0308\u2568\u00ba\u0393o\u0308n\u0303\u2564a\u0300\u2568\u0192\u2568i\u0301\u2564e\u0308\u2568\u2502\u2568\u2310\u2564a\u0308\u0393o\u0300\u00e6\u2568u\u0302_urlgot_268.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/oM-goKOVjeU_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/fK7CSrQ6OpM_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/s-jW4cyavW0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/UIAGmwT1_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/SCnBiAteLVI_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/3HCpeji1_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/_q5Nwh4Z6ao_8.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/JRL5Vvql_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/a2qLzOu_n0s_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Xmmy8LvV_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/DTq6Gu30-uA_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/3Vw7MoNBgx4_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/3pRrZ9TS_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/4RqDG4I4iAk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/ZVPU5c95_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/CPGf41PN_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/QUGT4a6qcJs_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/uKFI67bUzfg_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/kMI2JME3Aag_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/EizIwdII_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/u1r8f71c_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/JwfajujK_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/YJvuxdWs_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/b6XfVAZC9Zs_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/fJMvC8TV_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/uXf4C-YwbtM_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/3CQi0ZCCHvc_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/GVdnjHyU_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/dKqbUbuRxB4_0.avi",
+      "label": 1
+    }
+  ],
+  "val": [
+    {
+      "path": "train/NonFight/RR23nrP0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/I7u5I8Oa_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/dBkszzm-7mw_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/cBNVcBk3rjg_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/HW48LUZKOL4_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YUOfgfuh_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/u2Lkzfb0_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/NpznjZe7A2M_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/lL3FQltu_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/aKgSasWRJ2s_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/Swr7caI0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/mX4cQM1xMFc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/dP20avzQAf8_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/pinuwjwm_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PTy2vx8Ejas_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/F7W6PQ3V3y8_3.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/TuWan04E3gQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/GhZRf4GIw0w_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Pe1uIhp4dAQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/sadsa_958.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/_6-B11R9FJM_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/HVSv9sgz2ZI_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/gEODOSeI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/V89iCOJ1_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/vCO6CZNt_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/cy1gi3ZJb_c_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/1XFiS6Lt_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/4yTlGiDoxBo_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Fc45rUKM_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/6mrIIcAQ2fI_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/a7gBQaAFEtw_4.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/l4gqDHx9_dI_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/N1Q9v-saJ_g_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/kLHNW0uRutY_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/3SS0E4SmTk8_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/TuWan04E3gQ_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/3z7ncTuu_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/tILABXoHE7s_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/9CeKXVvD_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/ar5ns2zW4lY_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/i2sLegg2JPA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/CqJB8ZWLZ-o_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PTy2vx8Ejas_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/Fc45rUKM_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/9N4HikpX_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/RTDSFDSA_676.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/18xQQOv5_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/HbfZYAXw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/UvLAudRA91Y_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/oIEZ45OCmAw_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/TuWan04E3gQ_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/gBBRxXBI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/b6XfVAZC9Zs_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/MhVfgPWz_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/EGhykgb4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/0NWz-01A2yk_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/9U8J4abJGDg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/6JmCJbug_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/iquSbj5Wqj0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/0QSeuqzpcOQ_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/m3PZvVSL_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/7icHwpC_d44_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/E0rUpvbX_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/QkqaGJ9x_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/jCD7lUJQ7Xc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/0H2s9UJcNJ0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/4yzwSsis_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/\u2568\u00a1\u0393o\u0308E\u0301\u2564a\u0300\u2568\u0192\u2568\u2557\u2564a\u030a\u2568\u00a1\u2568\u2561\u2564a\u0300\u0393o\u0300o\u0300\u2568\u255b\u2564a\u030a\u0393o\u0308n\u0303\u0393o\u0300\u00a2\u2564a\u030a\u2568O\u0308\u2568u\u0301\u2564a\u030a\u2568\u00ab\u0393o\u0300o\u0301\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u0308\u0393o\u0300o\u0300\u2568E\u0301\u2564c\u0327\u2568\u2556\u2568o\u0301\u2564a\u030a\u2568\u00bc\u2568O\u0308\u2564a\u0308\u0393o\u0300\u00e6\u0393o\u0300\u00e6\u2564e\u0302\u2568\u2556\u2568\u00e6\u2564a\u030a\u2568\u255c\u0393o\u0300u\u0300\u2564c\u0327\u2568\u2561\u2568\u00ab\u2564a\u0308\u0393o\u0300\u00e6\u2568u\u0302\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564c\u0327\u2568\u00bd\u2568i\u0301\u2564a\u030a\u2568\u20a7\u2568\u2556\u2564a\u030a\u2568\u00a2\u2568\u00a5\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u030a\u2568o\u0302\u2568\u2555\u2564c\u0327\u2568o\u0302\u2568y\u0308\u2564c\u0327\u2568n\u0303\u0393o\u0300u\u0300\u2564e\u0308\u2568\u00a1\u2568\u2593\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00e6_urlgot_222.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/az7WDDFT_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/1dsLuL5Lvbc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/sadffg_950.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/C4SQF-UZzkA_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/RQbYptdw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/8VqTmuq4HcI_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/VpnCjE1l_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/UIsigi4O-sI_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/RFUr2krY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/6MSwCc0a_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/CqJB8ZWLZ-o_2.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/RfFGwwhG_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/f50PQz7mXds_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/jbSCSexU_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/S5dmvVF4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/cy1gi3ZJb_c_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/88ndrvAZpE8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/POGFN_430.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/OFwYyouR_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/\u0393o\u0300o\u0300\u2568\u00a2\u2564e\u0308\u2568\u2524\u2568a\u0301\u2564a\u0300\u2568\u20a7\u2568o\u0300\u2564a\u0308\u0393o\u0300o\u0300\u2568E\u0301\u2564c\u0327\u0393o\u0300\u00a2\u2568\u2524\u2564a\u0300\u0393u\u0302\u00e6\u2568\u0192\u2564a\u0308\u0393o\u0300\u00a5\u2568\u2310\u2564a\u030a\u2568O\u0308\u2568u\u0301\u2564a\u030a\u2568\u00ab\u0393o\u0300o\u0301\u2564a\u030a\u2568\u00aa\u2568\u00ba\u2564a\u030a\u2568\u255b\u0393o\u0308n\u0303 \u2564e\u0302\u2568E\u0301\u2568\u00e6\u2564a\u030a\u2568\u00a1\u0393o\u0308E\u0301\u2564c\u0327\u2568\u00ab\u2568\u255d\u2564e\u0308\u2568\u00ba\u0393o\u0308n\u0303\u2564a\u0300\u2568\u0192\u2568i\u0301\u2564e\u0308\u2568\u2502\u2568\u2310\u2564a\u0308\u0393o\u0300\u00e6\u2568u\u0302_urlgot_267.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/tIvvuvuJFYc_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/dxzvtJ4gPC0_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/1r91ACCe_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/hgMpDK55_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/SJ9WphBI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/PlHzsigAFas_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/2bBn7MLg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/9U8J4abJGDg_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Assault011_x264_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/C76VU1PQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/24E0xYYUz44_5.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/6YmBBzyX_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/cJvLTWGs-SE_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/KOaUqaC8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/ljLg4lFbS0Y_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/a7D2i0HTXGM_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/cfOKjx8l_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/cy1gi3ZJb_c_6.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/YaWxiAtCwxE_4.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/vJDAaUzYOi8_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/nNUeqFgG_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/ootage (_TwPzPRK7dc)_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/ZVPU5c95_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/sPd5Wmkc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/uKFI67bUzfg_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/mRqg-WXiR7Q_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/rn7Qjaj9_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/0H2s9UJcNJ0_2.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/QkqaGJ9x_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/TJfoIe801t8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/kMI2JME3Aag_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/310cmTrl_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/RVV3lolZ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/88ndrvAZpE8_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/mRqg-WXiR7Q_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/E2gqgFNyPL8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/cWJ92fkhME4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Gr3ikl6A2bE_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/gUYfrLHe_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/7-e3_UW7L7U_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/6Dej3-k3MRE_3.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/RYFG_777.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/551_wlV44GU_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/videoplayback (1)_55.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/umOs1WLBkuo_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/w1T3NmEAt00_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/SNGRni0hBUM_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/\u2568\u0192\u2568i\u0301\u2564a\u0300\u0393o\u0300\u00e6\u2568\u00ba\u2564a\u0300\u2568\u0192\u2568i\u0301\u2564c\u0327\u2568n\u0303\u2568\u00bb\u2564c\u0327\u2568\u2591\u2568\u00a5\u2564a\u0308\u0393o\u0300\u00e6\u0393o\u0300\u00e6\u2564a\u0308\u0393o\u0300\u00e6\u2568\u00a2\u2564a\u0308\u0393o\u0300u\u0300\u0393o\u0300o\u0301\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00a3\u2564a\u0308\u0393o\u0300o\u0300\u2568\u00a2\u2564a\u030a\u2568O\u0308\u2568\u00a2\u2564c\u0327\u2568\u00bc\u2568\u00bb\u2564c\u0327\u2568\u00a2\u2568\u2591\u2564A\u030a\u0393o\u0300\u00a5\u2568\u00e6_urlgot_121.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/6Dej3-k3MRE_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/JgXAUoyJ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/aKK0B4kpKZA_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/dfsafsghg_327.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/2sy_eLpH-PI_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/pKOUG5AqLpY_1.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/qrBAhb8K_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/_wVuRdfDHbE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/mRqg-WXiR7Q_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/4HH7yMU8y9A_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/Km94kW0O_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/NonFight/hWBjrqFS_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/uGGFPY75IYQ_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/truutrdf_1081.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/D6cjNRiP_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/Kx5lWLPZ0Y0_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/F7W6PQ3V3y8_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/1O4KGHbRt3M_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/EtRfZ2KP_0.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/sadsa_961.avi",
+      "label": 1
+    },
+    {
+      "path": "train/NonFight/7R1m3V8C30g_0.avi",
+      "label": 0
+    },
+    {
+      "path": "train/Fight/adg5WJ6y_1.avi",
+      "label": 1
+    },
+    {
+      "path": "train/Fight/oIEZ45OCmAw_2.avi",
+      "label": 1
+    }
+  ],
+  "test": [
+    {
+      "path": "test/NonFight/10uSOcwS_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/1AURh0Wj_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/1MVS2QPWbHc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/1MVS2QPWbHc_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/1W8hsVvyKt4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/1W8hsVvyKt4_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/1W8hsVvyKt4_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/1W8hsVvyKt4_3.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/2lrARl7utL4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/2lrARl7utL4_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/2lrARl7utL4_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/2qFnVnnZ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/32wXo9Dt_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/39BFeYnbu-I_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/4I1DGWsh_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/4p2iGvo8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/66U2c3YMjOI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/66U2c3YMjOI_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/6Rl7q_kXYbg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/6doZoiaG9PM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/6doZoiaG9PM_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/6doZoiaG9PM_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/6doZoiaG9PM_3.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/7emxm3za_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/7gLKFV5voOg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/8SmT9rE9_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/8m3onRfr_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/8s3rES1a_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/8tWVjrUW_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/9JxNZtUK_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/9kly-mpQczg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/9kly-mpQczg_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/A7FCl8G35Cs_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/A7FCl8G35Cs_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Assault006_x264_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Assault006_x264_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/BOnEkkm1_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Bp3wCVsS_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/BySljls4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/CrBTbDcb_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Cw0HuNI5_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/DeCoZoey_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/E9SvEiNt_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/EB08Cq4t_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/EFv961C5RgY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/F6kgeh23_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Fds7C6sp_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/FpDZIe2z_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Fwhi4UNI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/GCgD8AkV_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/GXvqyqYi_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/GYvqfFzN_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/I-QiUMPTWNE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/I-QiUMPTWNE_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/I-QiUMPTWNE_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/I3rTHE3L_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/I9OYGpUd_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/IMA4zYs83Lo_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/IvimSdBV_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/JECBfnp2ZXc_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/JECBfnp2ZXc_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/JECBfnp2ZXc_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/JOMXfA1R_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/K4qpMWJS_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/LKdiIccO_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/LoQZojhn_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/LruY67tu_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/LtfqEsod_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/MrEU15Ug_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/MxkTo5F-nvU_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/N8M1mmW9_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/NQpYodM6_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/NW4ndzCa_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/NWIc3Yat_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/NWqRgoGh_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/NYvOWjLU_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/NeyOxUHJ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Nlopikk0zhE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/NnUOjff0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/NoUdd8wq_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/O2rd3LTv_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Ob0YCDgS_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/PL8idmS7_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/PNgE-OKjhgU_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/PNgE-OKjhgU_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/PaTrwJbs_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/QRJFLxqK_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Qj3oZsaqNGE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/RIXaF_TkLlU_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/RIXaF_TkLlU_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/RIXaF_TkLlU_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/RQt37bnC_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Ry5c1PbcIa0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/S8jXc3sP_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/SJRnWfHAx_E_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/SJRnWfHAx_E_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/SJRnWfHAx_E_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/TP6mtOzL_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/UoS3KEYq_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/VF8M3gXp_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/VGKvz9qZ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/VIPpAkyG_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/VTOPSZvF_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/VVQBImyG_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/VtIQbKvy_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/VzHfmJeI_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/WPXtCPPS_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Wq0BuA8GM84_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Wq0BuA8GM84_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Xcd0v-KhKL4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/YDOJvzChqSg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/YL1qlr23_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/YYCGcBuE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Yf55ftZR_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/Yma07mlW_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/YukOkfIj_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/ZCUy99AN_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/ZCa5f4yq_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/ZwhC7Kyg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/aZxUVVqk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/bW2vHhYbzHM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/bW2vHhYbzHM_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/cpFWuHXF_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/cw8fPfUL_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/e8jli13nLaM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/eb4Oant1_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/egQvmVL2_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/etyiEs3j8x8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/etyiEs3j8x8_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/etyiEs3j8x8_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/fGyFpyjd_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/fO2vb61DcUk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/fO2vb61DcUk_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/g7fqR4gn_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/g8SVNUCm_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/gJV3TuKF_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/iE9hzgQD_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/iJ5Q1tar_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/jpYrguiW_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/kApoSGPK_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/kMgCk8Ku_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/l82NDOvk_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/mwuiYEBdkJs_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/mwuiYEBdkJs_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/myaBOqJ3_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/nTsOksk7_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/nVdn1krnTCQ_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/nVdn1krnTCQ_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/nVdn1krnTCQ_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/ngv36FBY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/nuf-d5GugL0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/nuf-d5GugL0_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/nuf-d5GugL0_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/oXeSTCLT_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/ojZVUz7i_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/q4jlVJRb_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/qFfqTQm0_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/qaAclucigpY_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/qaAclucigpY_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/qaAclucigpY_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/qyRJeYN5_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/r0mVR4J6_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/rJbh1niy_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/rtSWit6k_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/rwg8hp5X_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/scznszmE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/tSk5CEXB_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/tf_X7GtOGyE_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/tf_X7GtOGyE_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/tf_X7GtOGyE_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/tivF4CAg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/twBrsDhF_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/u-VcErKk6Qs_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/uZLLdl2P_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/utRmPckr_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/v1Sb6NhU_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/v4dhdnsxiX4_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/v4dhdnsxiX4_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/v4dhdnsxiX4_2.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/vAV3vIGr_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/vDeu44Su_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/vKUjLaXO_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/vXGRa5D6_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/w6VytllR_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/wMcODEtzJIA_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/wMcODEtzJIA_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/wyLoweAn_9Q_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/wyLoweAn_9Q_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/xRbCHA5YTi8_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/xV69l7Vj_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/y2pGPMqikJg_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/y2pGPMqikJg_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/yFaADLZw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/yN11pFfP_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/zGBzk5SeJOw_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/zGBzk5SeJOw_1.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/zMbmPG71_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/zOqs7Oh9oDM_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/zWevuNTR_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/NonFight/zsvJyWXp_0.avi",
+      "label": 0
+    },
+    {
+      "path": "test/Fight/0Ow4cotKOuw_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/0Ow4cotKOuw_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/0Ow4cotKOuw_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/0Ow4cotKOuw_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/0Ow4cotKOuw_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/1Kbw1bUw_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/1Kbw1bUw_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/1Kbw1bUw_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/1Kbw1bUw_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/1MVS2QPWbHc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/1MVS2QPWbHc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/1MVS2QPWbHc_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/1MVS2QPWbHc_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/1MVS2QPWbHc_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/1MVS2QPWbHc_5.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/39BFeYnbu-I_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/39BFeYnbu-I_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/39BFeYnbu-I_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/39BFeYnbu-I_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/39BFeYnbu-I_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/39BFeYnbu-I_5.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/39BFeYnbu-I_6.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/39BFeYnbu-I_7.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/39BFeYnbu-I_8.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/48J5lk4QcpE_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/48J5lk4QcpE_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/48J5lk4QcpE_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/48J5lk4QcpE_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/6Rl7q_kXYbg_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/6Rl7q_kXYbg_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/6Rl7q_kXYbg_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/6Rl7q_kXYbg_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/6Rl7q_kXYbg_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/6Rl7q_kXYbg_5.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/7gLKFV5voOg_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/7gLKFV5voOg_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/83d-16REC40_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/83d-16REC40_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/A7FCl8G35Cs_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/A7FCl8G35Cs_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/ASGGSDG_183.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/EFv961C5RgY_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/EFv961C5RgY_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/FXC43fACfPc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/FXC43fACfPc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/FXC43fACfPc_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/FXC43fACfPc_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/I-QiUMPTWNE_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/I-QiUMPTWNE_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/I-QiUMPTWNE_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/I-QiUMPTWNE_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/I-QiUMPTWNE_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/I-QiUMPTWNE_5.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/I-QiUMPTWNE_6.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/I-QiUMPTWNE_7.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/I-QiUMPTWNE_8.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/JECBfnp2ZXc_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/JECBfnp2ZXc_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/JECBfnp2ZXc_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/JECBfnp2ZXc_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/JECBfnp2ZXc_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/JECBfnp2ZXc_5.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/JECBfnp2ZXc_6.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/MxkTo5F-nvU_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/MxkTo5F-nvU_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/MxkTo5F-nvU_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/MxkTo5F-nvU_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/MxkTo5F-nvU_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/OvDMIkTb4XU_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/OvDMIkTb4XU_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/OvDMIkTb4XU_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/OvDMIkTb4XU_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/OvDMIkTb4XU_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/Q0v2MB0b_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/Qj3oZsaqNGE_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/Qj3oZsaqNGE_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/Qtcwz_K2Gvo_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/Qtcwz_K2Gvo_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RETYTDF_523.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RETYTDF_524.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RIXaF_TkLlU_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RIXaF_TkLlU_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RIXaF_TkLlU_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RIXaF_TkLlU_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RIXaF_TkLlU_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RIXaF_TkLlU_5.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RTHTRS_697.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RTHTRS_698.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RTHTRS_699.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RTHTRS_705.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RTHTRS_706.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RTHTRS_707.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RTHTRS_717.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RTHTRS_718.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RTHTRS_719.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/RTHTRS_720.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/Ry5c1PbcIa0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/SDFDSSDF_972.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/SDFDSSDF_973.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/SDFDSSDF_974.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/SDFDSSDF_976.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/SDFDSSDF_977.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/SDFDSSDF_978.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/SJRnWfHAx_E_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/SJRnWfHAx_E_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/SJRnWfHAx_E_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/SJRnWfHAx_E_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/TYRFDVD_1104.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/TYRFDVD_1105.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/TYRFDVD_1106.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/TYRFDVD_1109.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/TYRFDVD_1110.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/TYRFDVD_1112.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/TYRFDVD_1113.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/Wq0BuA8GM84_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/XM0NI7ZmwWM_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/XM0NI7ZmwWM_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/XM0NI7ZmwWM_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/XM0NI7ZmwWM_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/Xcd0v-KhKL4_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/YDOJvzChqSg_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/YDOJvzChqSg_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/YDOJvzChqSg_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/YDOJvzChqSg_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/YDOJvzChqSg_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/bW2vHhYbzHM_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/e5Dmmply_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/e5Dmmply_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/e5Dmmply_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/etyiEs3j8x8_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/etyiEs3j8x8_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/etyiEs3j8x8_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/etyiEs3j8x8_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/etyiEs3j8x8_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/etyiEs3j8x8_5.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/etyiEs3j8x8_8.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/fbtEhNq5a6E_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/g-qjkePEXQA_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/g-qjkePEXQA_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/g-qjkePEXQA_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/g-qjkePEXQA_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/g6jdqkcdgqk_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/g6jdqkcdgqk_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/g6jdqkcdgqk_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/g6jdqkcdgqk_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/g6jdqkcdgqk_5.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/hytjfg_354.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/mwuiYEBdkJs_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/mwuiYEBdkJs_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/mwuiYEBdkJs_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/mwuiYEBdkJs_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/mwuiYEBdkJs_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/mwuiYEBdkJs_5.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nVdn1krnTCQ_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nVdn1krnTCQ_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nVdn1krnTCQ_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nVdn1krnTCQ_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nVdn1krnTCQ_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nVdn1krnTCQ_6.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nuf-d5GugL0_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nuf-d5GugL0_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nuf-d5GugL0_10.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nuf-d5GugL0_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nuf-d5GugL0_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nuf-d5GugL0_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nuf-d5GugL0_5.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nuf-d5GugL0_6.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nuf-d5GugL0_7.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/nuf-d5GugL0_9.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/qaAclucigpY_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/qaAclucigpY_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/qaAclucigpY_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/qaAclucigpY_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/tf_X7GtOGyE_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/tf_X7GtOGyE_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/tf_X7GtOGyE_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/tf_X7GtOGyE_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/trtrhrt_1039.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/trtrhrt_1040.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/trtrhrt_1048.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/trtrhrt_1049.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/trtrhrt_1050.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/trtrhrt_1053.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/trtrhrt_1054.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/v4dhdnsxiX4_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/v4dhdnsxiX4_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/v4dhdnsxiX4_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/v4dhdnsxiX4_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/xDjgfhGt-YA_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/y_vX9FtjLaQ_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/y_vX9FtjLaQ_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/y_vX9FtjLaQ_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/y_vX9FtjLaQ_3.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/y_vX9FtjLaQ_4.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/y_vX9FtjLaQ_5.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/y_vX9FtjLaQ_6.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/zOqs7Oh9oDM_0.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/zOqs7Oh9oDM_1.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/zOqs7Oh9oDM_2.avi",
+      "label": 1
+    },
+    {
+      "path": "test/Fight/zOqs7Oh9oDM_3.avi",
+      "label": 1
+    }
+  ]
+}
